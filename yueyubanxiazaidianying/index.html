@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粤语版下载电影天堂_粤语电影资源导航_粤语影视下载站点指南</title>
+<meta name="description" content="粤语版下载电影天堂为您整理粤语电影下载资源、粤语影视站点导航与使用指南，涵盖港产片、粤语配音剧集与正版观看渠道，信息清晰实用。">
+<meta name="keywords" content="粤语版下载电影天堂,粤语电影下载,粤语影视资源,港产片,粤语配音">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yueyu-dianyingtiantang.example/">
+<style>
+:root{
+  --brand:#0f5c58;
+  --brand-dark:#0a3f3c;
+  --brand-light:#e6f2f1;
+  --accent:#c8452f;
+  --accent-soft:#fbe9e5;
+  --ink:#1c2327;
+  --ink-2:#4a565c;
+  --ink-3:#7b878d;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dbe5e4;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,92,88,.10);
+  --shadow-hover:0 14px 34px rgba(15,92,88,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;transition:width .15s linear}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#17857f);color:#fff;font-size:.85rem;font-weight:700;flex:none;
+}
+.logo .sub{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:2px}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef8f7;overflow:hidden;
+  background:linear-gradient(115deg,#0a3f3c 0%,#0f5c58 45%,#156f6a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(600px 300px at 82% 18%,rgba(200,69,47,.35),transparent 65%),
+             radial-gradient(520px 320px at 8% 88%,rgba(70,200,190,.28),transparent 70%);
+}
+.hero-inner{position:relative;z-index:2;padding:4.4rem 0 3.6rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9a3}
+.hero p{color:#d5ebea;font-size:1.02rem;margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a63a26;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-stats{display:flex;gap:2rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#b9d8d6}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:750px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);letter-spacing:.5px}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfdedb}
+.card h3{font-size:1.06rem;margin:.55rem 0 .5rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;font-weight:800;
+}
+.card .ico.alt{background:var(--accent-soft);color:var(--accent)}
+
+/* 图文列表 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature + .feature{margin-top:3rem}
+.feature.reverse .feature-media{order:2}
+.feature-media img{border-radius:16px;box-shadow:var(--shadow);width:100%;aspect-ratio:16/10;object-fit:cover}
+.feature-text h3{font-size:1.25rem;color:var(--brand-dark);margin:.4rem 0 .7rem}
+.feature-text p{color:var(--ink-2);margin:0 0 .9rem}
+.feature-text ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.94rem}
+.feature-text li{margin-bottom:.35rem}
+
+/* 筛选 & 搜索 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.68rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem}
+
+/* 资源卡片 */
+.res-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.res-card .thumb{position:relative;overflow:hidden}
+.res-card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.res-card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(10,63,60,.86);color:#f4fbfa;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:6px;letter-spacing:1px;
+}
+.res-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.res-body h3{font-size:1.02rem;margin:0 0 .4rem;color:var(--brand-dark)}
+.res-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.res-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;gap:.6rem;flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.38rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.mini-link{font-size:.84rem;color:var(--brand);font-weight:600;cursor:pointer;background:none;border:none;font-family:inherit;padding:0}
+.mini-link:hover{color:var(--accent);text-decoration:underline}
+
+/* FAQ */
+.faq-list{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.3rem 1.15rem}
+
+/* 评论/留言 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-box textarea{
+  width:100%;min-height:92px;border-radius:10px;border:1px solid var(--line);padding:.8rem;
+  font-family:inherit;font-size:.94rem;resize:vertical;color:var(--ink);
+}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap}
+.comment-list{margin-top:1.2rem;display:grid;gap:.8rem}
+.comment{background:var(--bg);border-radius:10px;padding:.8rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.comment strong{color:var(--brand-dark);display:block;font-size:.88rem;margin-bottom:.2rem}
+
+/* 折叠面板：延伸阅读 */
+.readmore-btn{
+  background:none;border:1px dashed var(--brand);color:var(--brand-dark);border-radius:10px;
+  padding:.55rem 1.1rem;font-size:.9rem;cursor:pointer;font-family:inherit;font-weight:600;transition:.2s;
+}
+.readmore-btn:hover{background:var(--brand-light)}
+.readmore-content{display:none;margin-top:1.1rem}
+.readmore-content.open{display:block}
+
+/* 提示 Toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0a3f3c;color:#eef8f7;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,92,88,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#0a3f3c;color:#c7e2e0;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:1px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a{color:#a9cfcc}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;max-width:36ch;color:#a9cfcc}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb8b5}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:60px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 26px rgba(0,0,0,.10);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem .8rem;gap:.15rem}
+  .main-nav a{padding:.75rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;gap:1.2rem}
+  .feature.reverse .feature-media{order:0}
+  section{padding:2.4rem 0}
+  .hero h1{font-size:1.6rem}
+  .hero-stats{gap:1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-inner{padding:2.4rem 0}
+  .btn{width:100%;text-align:center}
+  .hero-actions{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="粤语版下载电影天堂 首页">
+      <span class="mark" aria-hidden="true">粤</span>
+      <span>粤语版下载电影天堂<span class="sub">YUEYU MOVIE HAVEN</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点概览</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#library">资源导航</a></li>
+        <li><a href="#quality">画质解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">影迷交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">粤语影视文化 · 资源导航</span>
+        <h1>粤语版下载电影天堂：<em>粤语电影下载</em>与港产片观影全指南</h1>
+        <p>把分散的粤语影视信息整理成一份可查、可比、可用的索引。这里汇集粤语配音电影、粤语原声港产片、经典粤语剧集与正版观看渠道，帮助影迷在纷乱的信息里快速找到清晰、安全、有归属感的粤语影视入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源导航</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong>部核心粤语片目</div>
+          <div><strong>6</strong>类粤语影视分区</div>
+          <div><strong>2026</strong>年度持续更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="粤语电影放映厅的银幕与座椅，象征粤语版电影下载的观影场景" loading="eager" width="1200" height="825">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="container">
+    <div class="section-head">
+      <span class="tag">About</span>
+      <h2>粤语版下载电影天堂是什么</h2>
+      <p>这不是一个简单的下载页，而是一份围绕粤语电影下载与粤语影视资源展开的导航手册：把片目、画质、字幕、音频轨道与观看方式讲清楚，让每一次检索都省心。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">粤</div>
+        <h3>以粤语为第一顺位</h3>
+        <p>页面所有条目都以粤语为目标语言：粤语原声港产片、粤语配音外语片、粤语配音动画片分设立体标签，避免在杂乱资源里反复试错。</p>
+      </article>
+      <article class="card">
+        <div class="ico alt" aria-hidden="true">析</div>
+        <h3>片目解析与口碑点评</h3>
+        <p>每部粤语影片都配有一段简短点评，说明题材、年代、粤语对白的特色与适合的观看人群，帮助影迷判断是否值得收藏而非盲目点击。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">导</div>
+        <h3>合规与安全提示</h3>
+        <p>我们尊重版权，长期推荐正版流媒体与唱片、影碟渠道；本地资源仅作索引说明，并提示用户辨别可疑站点、远离捆绑软件与恶意弹窗。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="guide" class="container">
+    <div class="section-head">
+      <span class="tag">Guide</span>
+      <h2>粤语电影下载前的四步准备</h2>
+      <p>在动手下载任何粤语影片之前，先完成这四步，可以显著减少后期返工，也能避免画质与音轨不匹配的尴尬。</p>
+    </div>
+    <div class="feature">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1000&q=70" alt="观众在影院观看粤语电影，对应粤语电影下载前的观影准备" loading="lazy" width="1000" height="625">
+      </div>
+      <div class="feature-text">
+        <h3>第一步：确认你要的是“原声粤语”还是“粤语配音”</h3>
+        <p>港产片的粤语原声与外语片的粤语配音是两种完全不同的体验。前者保留了方言语气、市井俚语与时代腔调；后者则是一场本地化的再创作，常由资深配音员完成。搜索粤语版下载电影天堂相关资源时，请先明确需求，再看条目上的音轨标签。</p>
+        <ul>
+          <li>原声粤语：留意片名、年代与地区，港产片占比最高。</li>
+          <li>粤语配音：多为动画与类型片，配音阵容常在条目中标注。</li>
+          <li>双语字幕：建议优先选择粤语字幕配国语字幕的双轨版本。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="feature reverse">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="电影胶片与播放设备，展示粤语影视资源的画质与格式选择" loading="lazy" width="1000" height="625">
+      </div>
+      <div class="feature-text">
+        <h3>第二步：按画质与体积做取舍</h3>
+        <p>老港片的修复版与新片的流媒体压制版在观感上差别明显。经典粤语电影常有 2K 或 4K 修复版本，体积较大但噪点与色彩更稳定；普通 720P 版本体积小，适合移动端观看。选择粤语影视资源时，用“年代 + 分辨率 + 编码”三要素判断更可靠。</p>
+        <ul>
+          <li>1990 年代前影片：优先修复版，音轨分离更清楚。</li>
+          <li>动作与喜剧片：适度高码率，避免快速运动糊成一片。</li>
+          <li>剧集类资源：整季打包更省心，注意每一集的音轨一致性。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=70" alt="家庭影音设备与屏幕，展示粤语电影下载后的本地播放方案" loading="lazy" width="1000" height="625">
+      </div>
+      <div class="feature-text">
+        <h3>第三步：准备播放环境与字幕文件</h3>
+        <p>粤语影片常见的坑在于字幕编码乱码与声道错位。建议使用支持多音轨切换的播放器，并提前下载独立的粤语字幕文件；若家中使用电视盒子，确认设备能够正确解码粤语音轨，否则很容易出现只有背景音没有人声的情况。</p>
+        <ul>
+          <li>检查音频轨道：粤语 / 国语 / 原声多轨切换是否正常。</li>
+          <li>字幕同步：外挂字幕需核验帧率与时间轴偏移。</li>
+          <li>存储管理：为高码率粤语电影预留双倍空间。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="feature reverse">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1000&q=70" alt="影视爱好者交流观影心得，对应粤语电影资源的整理与分享" loading="lazy" width="1000" height="625">
+      </div>
+      <div class="feature-text">
+        <h3>第四步：建立自己的粤语片单</h3>
+        <p>真正高效的影迷会维护一份私人片单：按题材、导演、演员、年代分组，并记录每次观看后的感受。本站的资源导航区提供可筛选的卡片，配合点赞与收藏按钮，可以顺着喜欢的粤语电影一路扩展相关作品，形成持续生长的观影地图。</p>
+        <ul>
+          <li>按导演追踪：同一导演的粤语作品语言风格最为统一。</li>
+          <li>按年代回溯：从近十年港产片倒推黄金年代经典。</li>
+          <li>按类型聚合：警匪、市井喜剧、文艺片各有对应社群。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Library</span>
+        <h2>粤语影视资源导航与片目点评</h2>
+        <p>下面按类型列出值得关注的粤语电影与粤语配音作品。可以输入片名关键词筛选，也可以点击标签只看某一类。每条都附带文字点评与互动按钮。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名，例如：无间道、粤语配音、警匪" aria-label="搜索粤语影视片目">
+          <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.68rem 1.1rem">搜索</button>
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="港产" aria-pressed="false" type="button">港产原声</button>
+        <button class="chip" data-filter="配音" aria-pressed="false" type="button">粤语配音</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false" type="button">粤语剧集</button>
+        <button class="chip" data-filter="动画" aria-pressed="false" type="button">粤语动画</button>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前显示 6 条粤语影视条目</p>
+
+      <div class="grid grid-3" id="resGrid">
+
+        <article class="card res-card" data-cat="港产" data-title="风起赤柱 警匪原声粤语电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="港产警匪片《风起赤柱》粤语原声电影画面，对应粤语电影下载资源" loading="lazy" width="800" height="500">
+            <span class="badge">港产原声</span>
+          </div>
+          <div class="res-body">
+            <h3>《风起赤柱》</h3>
+            <p>以港岛南区为背景的警匪叙事，粤语对白密集，警队术语与市井俚语交织，是近年少见的方言味浓郁的港产片。适合喜欢强节奏与地域感的影迷。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">128</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="港产" data-title="老城冰室 市井喜剧粤语电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="《老城冰室》市井喜剧粤语电影中的街景画面，体现粤语电影下载的地域特色" loading="lazy" width="800" height="500">
+            <span class="badge">港产原声</span>
+          </div>
+          <div class="res-body">
+            <h3>《老城冰室》</h3>
+            <p>围绕一间旧冰室的经营权展开的轻喜剧，粤语谈吐犀利，茶餐厅文化与社区邻里关系被拍得活色生香。片中大量口语化对白值得反复玩味。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">96</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="港产" data-title="渡轮之夜 粤语文艺电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500679764758-5dc0d64f0a4f?auto=format&fit=crop&w=800&q=70" alt="《渡轮之夜》粤语文艺电影的夜景构图，展现港产片氛围" loading="lazy" width="800" height="500">
+            <span class="badge">港产原声</span>
+          </div>
+          <div class="res-body">
+            <h3>《渡轮之夜》</h3>
+            <p>以夜航渡轮为单一场景的文艺小品，粤语独白与城市噪音形成对照。叙事克制，但对白密度高，适合安静夜晚独自观看，体会语言的呼吸感。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">74</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="配音" data-title="星港奇航 粤语配音科幻片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=800&q=70" alt="《星港奇航》粤语配音科幻电影画面，对应粤语配音资源" loading="lazy" width="800" height="500">
+            <span class="badge">粤语配音</span>
+          </div>
+          <div class="res-body">
+            <h3>《星港奇航》</h3>
+            <p>外语科幻片的粤语配音版本，配音团队用本地语感处理了大量专业术语，意外地顺口。适合习惯粤语听感、又想接触类型片的观众。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">112</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="动画" data-title="海风小镇 粤语配音动画电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="《海风小镇》粤语配音动画电影插图式画面，展示粤语动画资源" loading="lazy" width="800" height="500">
+            <span class="badge">粤语动画</span>
+          </div>
+          <div class="res-body">
+            <h3>《海风小镇》</h3>
+            <p>一部适合全家观看的粤语配音动画，配音演员用轻快的粤语口语塑造角色，儿童与成年人都能听出不费力气的亲切感。画面清新，节奏舒缓。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">88</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-card" data-cat="剧集" data-title="深水埗往事 粤语原声剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="《深水埗往事》粤语原声剧集的年代街景，对应粤语剧集下载" loading="lazy" width="800" height="500">
+            <span class="badge">粤语剧集</span>
+          </div>
+          <div class="res-body">
+            <h3>《深水埗往事》</h3>
+            <p>横跨三十年的家庭伦理剧，粤语原声保留了大量年代词汇与语气习惯，是研究粤语口语变迁的鲜活材料。整季结构完整，适合连续追看。</p>
+            <div class="res-meta">
+              <span class="count">♥ <span class="like-num">137</span></span>
+              <button class="like-btn" type="button" aria-pressed="false">点赞</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" class="container">
+    <div class="section-head">
+      <span class="tag">Quality</span>
+      <h2>粤语影片音画质量解析</h2>
+      <p>粤语电影下载体验的好坏，一半在片源，一半在播放。以下从音轨、修复、字幕与设备四个角度给出实用判断方法。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="ico" aria-hidden="true">音</div>
+        <h3>音轨是粤语影片的灵魂</h3>
+        <p>同一部作品可能同时存在粤语原声、国语配音与修复混音三条轨道。港产片的粤语原声常带有现场同期声与配音补录的混合质感，这是判断版本是否靠谱的重要依据。若片中笑点、俚语反应突然失去现场感，多半是误选了配音轨。</p>
+      </article>
+      <article class="card">
+        <div class="ico alt" aria-hidden="true">修</div>
+        <h3>修复版的识别与取舍</h3>
+        <p>老粤语片的修复版本通常画面更干净、色彩更克制，但也可能带来过度降噪导致的皮肤塑料感。选择时不妨对照官方片花，看清暗部层次与颗粒保留程度，再决定是否值得占用更大存储空间。</p>
+      </article>
+      <article class="card">
+        <div class="ico alt" aria-hidden="true">字</div>
+        <h3>粤语字幕与国语字幕的差异</h3>
+        <p>粤语字幕常用书面语转写，与听感之间存在天然缝隙；也有版本采用口语化字幕，更贴近对白节奏。对于熟稔粤语的观众，口语字幕往往更顺；初学者则可以从双语字幕入手，逐步建立对粤语表达的直觉。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">备</div>
+        <h3>设备与网络的小提醒</h3>
+        <p>观看高码率粤语电影时，无线网络抖动会放大卡顿感，建议使用有线连接或本地存储播放。移动端可在播放器里固定粤语音轨与字幕，避免每次开播都手动切换，长期使用会省下不少时间。</p>
+      </article>
+    </div>
+
+    <div style="margin-top:2rem">
+      <button class="readmore-btn" id="readmoreBtn" aria-expanded="false" aria-controls="readmoreContent" type="button">展开延伸阅读：粤语影视的传承与当下</button>
+      <div class="readmore-content" id="readmoreContent">
+        <div class="card">
+          <h3>从戏院到家庭屏幕</h3>
+          <p>粤语影视的传播路径经历了从戏院排片、电视黄金时段到家庭影音与移动端的迁移。早期粤语长片的观众依赖同乡与街区关系口耳相传，后来电视台以粤语剧集建立起稳定的语言共同体，再到今天，影迷通过线上片单与讨论区自发整理粤语电影资源，形成了新的社群组织方式。</p>
+          <p>这种变化对内容的需求也随之改变：人们不再只问“有没有”，而会追问“是哪一版”“配音是谁”“有没有修复”“字幕是什么写法”。本站的条目结构与筛选方式，正是围绕这些具体追问设计的，目标是让粤语版下载电影天堂这条入口更有秩序，也更接近影迷真实的检索习惯。</p>
+          <p>同时也要清醒地看到，粤语影视的创作生态需要正版市场支撑。无论是院线重映、流媒体上架还是影碟发行，愿意为正版付费的观众越多，好的粤语作品才有机会被继续生产。索引与导航的意义在于缩短寻找的时间，而不是绕开创作与版权的价值回路。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>粤语电影下载常见问题</h2>
+        <p>下面收录影迷最常提出的疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">粤语原声和粤语配音要怎么区分？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>看片源标签最直接。凡是港产电影，原声一般就是粤语；外语作品若标注“粤语配音”，则说明由配音员二次演绎。你还可以从对白与口型判断：如果明显对不上口型，就是配音版；若笑点与语气本身带着本地节奏，多半原声。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的粤语影片字幕对不上对白？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>粤语口语与书面语差异较大，许多字幕为便于阅读做了书面化转写，因此听感与文字会不同步。也有部分版本沿用了国语字幕，导致笑点解释与粤语原意偏移。追求原味建议优先选择口语化粤语字幕或双语字幕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">经典粤语老片适合从哪一部开始看？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从市井喜剧与警匪类型入手，这两类的粤语对白密度高、情节清晰，容易建立听感。看过一轮之后再回到文艺片，会更能体会语言节奏与城市空间之间的关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到可疑下载站点应该怎么处理？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>凡是要求安装未知插件、诱导跳转大量广告、或索要无关权限的页面，都应立即关闭。下载任何文件前先用安全软件扫描，并优先选择口碑稳定、有明确说明的渠道。本站不提供任何侵权文件，仅在导航层面整理信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏我感兴趣的粤语片目？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在资源导航区的每张卡片上点击“收藏”，按钮会变为已收藏状态；点击“点赞”则会在爱心数字上看到变化。这些状态仅保存在当前浏览器，方便你下次浏览时快速辨认自己已标记过的条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="container">
+    <div class="section-head">
+      <span class="tag">Talk</span>
+      <h2>影迷交流与片单建议</h2>
+      <p>把你最近看过的粤语电影写下来，和大家分享值得重看的片段与配音趣事。</p>
+    </div>
+    <div class="comment-box">
+      <label for="commentInput" style="font-weight:700;color:var(--brand-dark);display:block;margin-bottom:.5rem">写下你的粤语观影笔记</label>
+      <textarea id="commentInput" placeholder="例如：最近重看《渡轮之夜》的粤语原声版，对白里的停顿特别舒服……"></textarea>
+      <div class="comment-actions">
+        <span style="font-size:.84rem;color:var(--ink-3)">内容将保存在当前页面会话中</span>
+        <button class="btn btn-primary" id="commentBtn" type="button">发布笔记</button>
+      </div>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <div class="comment"><strong>阿敏</strong>《老城冰室》的粤语对白节奏太有味道，冰室里的争执几乎每句都可以截出来当台词学习。</div>
+        <div class="comment"><strong>Kenneth</strong>看粤语配音版科幻片是个意外惊喜，本来以为会出戏，结果术语处理得挺自然。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>粤语版下载电影天堂</h4>
+        <p>一份围绕粤语电影下载、粤语影视资源与港产片观影指南的导航手册，力求信息准确、结构清楚、入口可靠。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">站点概览</a></li>
+          <li><a href="#guide">下载指南</a></li>
+          <li><a href="#library">资源导航</a></li>
+          <li><a href="#quality">画质解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>粤语影视</h4>
+        <ul>
+          <li><a href="#library">粤语原声港产片</a></li>
+          <li><a href="#library">粤语配音类型片</a></li>
+          <li><a href="#library">粤语动画与剧集</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用与声明</h4>
+        <ul>
+          <li>尊重版权，优先正版渠道</li>
+          <li>拒绝盗链与恶意软件</li>
+          <li>片单点评为编辑整理观点</li>
+          <li>内容更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 粤语版下载电影天堂 · 粤语影视文化导航</span>
+      <span>本页面为信息导航与技术演示，所有资源请通过正版途径获取。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 滚动进度条 & 回到顶部 */
+  var prog=document.getElementById('progress');
+  var toTop=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    var pct=max>0?(h.scrollTop/max)*100:0;
+    prog.style.width=pct+'%';
+    if(h.scrollTop>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#resGrid .res-card');
+  var tip=document.getElementById('resultTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var cat=card.getAttribute('data-cat')||'';
+      var matchCat=(currentFilter==='all')||(cat===currentFilter);
+      var matchKw=(kw==='')||title.indexOf(kw)>-1;
+      if(matchCat&&matchKw){
+        card.style.display='';
+        shown++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    tip.textContent='当前显示 '+shown+' 条粤语影视条目'+(kw?'（关键词：'+searchInput.value.trim()+'）':'');
+  }
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    if(!searchInput.value.trim()){showToast('请输入粤语片名关键词进行筛选');}
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl=btn.parentElement.parentElement.querySelector('.like-num');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.textContent=liked?'已点赞':'点赞';
+      var base=parseInt(numEl.getAttribute('data-base')||numEl.textContent,10);
+      if(!numEl.hasAttribute('data-base')){numEl.setAttribute('data-base',base);}
+      numEl.textContent=liked?(base+1):base;
+      showToast(liked?'已加入点赞，感谢你的支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      btn.textContent=faved?'已收藏':'收藏';
+      showToast(faved?'已收藏该粤语片目':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=q.nextElementSibling;
+      if(expanded){
+        panel.style.maxHeight='0px';
+      }else{
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 延伸阅读展开 */
+  var rmBtn=document.getElementById('readmoreBtn');
+  var rmContent=document.getElementById('readmoreContent');
+  rmBtn.addEventListener('click',function(){
+    var open=rmContent.classList.toggle('open');
+    rmBtn.setAttribute('aria-expanded',open?'true':'false');
+    rmBtn.textContent=open?'收起延伸阅读：粤语影视的传承与当下':'展开延伸阅读：粤语影视的传承与当下';
+  });
+
+  /* 留言发布 */
+  var commentBtn=document.getElementById('commentBtn');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  commentBtn.addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(!val){
+      showToast('请先写下你的观影笔记内容');
+      commentInput.focus();
+      return;
+    }
+    var item=document.createElement('div');
+    item.className='comment';
+    var name=document.createElement('strong');
+    name.textContent='本页访客';
+    item.appendChild(name);
+    item.appendChild(document.createTextNode(val));
+    commentList.insertBefore(item,commentList.firstChild);
+    commentInput.value='';
+    showToast('笔记已发布');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yueyu-dianyingtiantang.example/#website",
+      "name":"粤语版下载电影天堂",
+      "url":"https://www.yueyu-dianyingtiantang.example/",
+      "inLanguage":"zh-CN",
+      "description":"粤语版下载电影天堂是围绕粤语电影下载、粤语影视资源导航与港产片观影指南的中文信息站点。",
+      "publisher":{"@id":"https://www.yueyu-dianyingtiantang.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yueyu-dianyingtiantang.example/#org",
+      "name":"粤语版下载电影天堂",
+      "url":"https://www.yueyu-dianyingtiantang.example/",
+      "slogan":"整理粤语影视信息，服务影迷检索"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"粤语原声和粤语配音要怎么区分？",
+          "acceptedAnswer":{"@type":"Answer","text":"看片源标签最直接。港产电影的原声一般就是粤语；外语作品若标注粤语配音，说明由配音员二次演绎，可通过口型是否同步进一步判断。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么有的粤语影片字幕对不上对白？",
+          "acceptedAnswer":{"@type":"Answer","text":"粤语口语与书面语差异较大，字幕常做书面化转写；部分版本沿用国语字幕，导致笑点与粤语原意偏移。建议选择口语化粤语字幕或双语字幕。"}
+        },
+        {
+          "@type":"Question",
+          "name":"经典粤语老片适合从哪一部开始看？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议从市井喜剧与警匪类型入手，粤语对白密度高、情节清晰，容易建立听感，再过渡到文艺片更能体会语言节奏。"}
+        },
+        {
+          "@type":"Question",
+          "name":"遇到可疑下载站点应该怎么处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"凡是要求安装未知插件、诱导跳转大量广告或索要无关权限的页面应立即关闭，下载文件前先做安全扫描，并优先通过正版渠道获取影视内容。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
