@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人影视官网首页_影视资源站使用说明_人人影视官网首页官网</title>
+<meta name="description" content="人人影视官网首页提供影视资源站使用说明、字幕译制团队介绍、剧集更新日历与常见问题，帮助新老用户快速了解影视资源站首页的功能与访问方式。">
+<meta name="keywords" content="人人影视官网首页,影视资源站,字幕译制,剧集更新">
+<link rel="canonical" href="https://www.rrys-homepage.example/">
+<meta property="og:title" content="人人影视官网首页｜影视资源站使用说明">
+<meta property="og:description" content="了解人人影视官网首页的栏目结构、字幕译制流程、剧集更新节奏与常见问题解答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d3b7a;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#16202c;
+  --ink-2:#40505f;
+  --line:#dbe4ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+nav.main a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a.active{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:1rem}
+.search-box input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;padding:.45rem .9rem;border-radius:999px;
+  font-size:.85rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.2rem;color:var(--brand-dark);
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0d3b7a 0%,#1f6feb 55%,#3a8dff 100%);
+  color:#fff;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 1rem}
+.hero p{color:#dbe9ff;margin:0 0 1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:2px solid transparent;transition:.25s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#e8f1ff;text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.22);
+}
+.hero-figure figcaption{font-size:.82rem;color:#dbe9ff;padding:.55rem .9rem;text-align:center}
+
+/* section */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:880px}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);margin-bottom:.5rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,111,235,.15);border-color:#bcd4f7}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.25rem;margin-bottom:.6rem;
+}
+
+/* feature / list */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.checklist{list-style:none;margin:1rem 0 0;padding:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* tags / filter */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem 1rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* updates table-ish */
+.update-list{display:grid;gap:.8rem}
+.update-item{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+.update-item .date{font-size:.82rem;color:var(--brand);font-weight:700;text-align:center;background:var(--brand-soft);border-radius:8px;padding:.35rem 0}
+.update-item h4{margin:0 0 .2rem;font-size:1rem}
+.update-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.badge{font-size:.75rem;padding:.2rem .6rem;border-radius:999px;background:#fff3ea;color:#c1500f;font-weight:700;white-space:nowrap}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;padding:1.4rem .8rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+}
+details[open]{border-color:#bcd4f7}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* interact bar */
+.interact{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:1.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.like.on{background:var(--accent);border-color:var(--accent)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+/* footer */
+footer.site{background:#0d2440;color:#c9d8ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45rem;font-size:.9rem}
+footer.site a{color:#c9d8ea}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fa6c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main ul{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;gap:.1rem;
+    box-shadow:0 10px 24px rgba(22,32,44,.1);
+  }
+  nav.main ul.open{display:flex}
+  nav.main ul li a{display:block;padding:.6rem 0;border-bottom:1px solid #eef3f9}
+  .nav-toggle{display:block}
+  .search-box{display:none}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .update-item{grid-template-columns:1fr;gap:.4rem}
+  .update-item .date{justify-self:start;text-align:left;padding:.25rem .8rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .grid-4,.stats{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">人人影视<span>官网首页</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#intro">首页概览</a></li>
+        <li><a href="#columns">栏目结构</a></li>
+        <li><a href="#subteam">字幕译制</a></li>
+        <li><a href="#calendar">更新节奏</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索栏目关键词" aria-label="搜索栏目关键词">
+      <button id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">RRYS · HOMEPAGE</span>
+      <h1>人人影视官网首页：一站式了解影视资源站的栏目与玩法</h1>
+      <p>这里汇集人人影视官网首页的整体栏目逻辑、字幕译制流程、每周剧集更新节奏与新手使用说明。无论你是第一次打开首页的新用户，还是长期关注美剧、日剧、韩剧与海外纪录片的老用户，都能在本页找到清晰、可对照的入口说明与内容解析。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#columns">查看栏目结构</a>
+        <a class="btn btn-ghost" href="#guide">新手使用指南</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="人人影视官网首页影视资源站栏目概览界面示意" loading="lazy" width="900" height="600">
+      <figcaption>首页栏目结构与剧集卡片布局示意</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="columns">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">栏目结构</span>
+      <h2>人人影视官网首页由哪些核心板块组成</h2>
+      <p>一个清晰的影视资源站首页，通常需要在首屏就完成「分类一目了然、更新一眼可见、检索一步到位」三件事。人人影视官网首页的栏目组织正是围绕这三点展开，让用户不必反复点击就能判断当天值得打开哪些剧集。</p>
+    </div>
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-tag="剧集">
+        <div class="icon">🎬</div>
+        <h3>热播剧集区</h3>
+        <p>首页顶部集中展示当周热度最高的美剧、英剧与国产剧，卡片上标注更新集数、字幕状态与清晰度，帮助用户在最短时间内锁定正在追更的目标。</p>
+      </article>
+      <article class="card" data-tag="电影">
+        <div class="icon">🍿</div>
+        <h3>电影与纪录片区</h3>
+        <p>按题材、年份与地区归类的电影入口，附有人人人影视译制组的简介与推荐理由，纪录片专栏则侧重自然、历史与社会议题，适合周末深度观看。</p>
+      </article>
+      <article class="card" data-tag="字幕">
+        <div class="icon">✍️</div>
+        <h3>字幕与译制动态</h3>
+        <p>展示各语种字幕组的开工计划、校对进度与上线时间，用户可以在首页直接看到自己关注语种的当日动态，减少在多个页面之间来回跳转的麻烦。</p>
+      </article>
+      <article class="card" data-tag="剧集">
+        <div class="icon">📅</div>
+        <h3>更新日历</h3>
+        <p>以周为单位列出每日上新的剧集与集数，配合时区换算说明，方便国内用户对照北美、日韩当地的播出时间，提前安排自己的观看节奏。</p>
+      </article>
+      <article class="card" data-tag="电影">
+        <div class="icon">⭐</div>
+        <h3>口碑推荐榜</h3>
+        <p>由编辑与译制成员共同维护的推荐清单，包含近期口碑较高的小众片单与往年高分回看列表，帮助用户避开低质量内容，把时间花在值得看的作品上。</p>
+      </article>
+      <article class="card" data-tag="字幕">
+        <div class="icon">🔎</div>
+        <h3>搜索与标签体系</h3>
+        <p>首页内置关键词搜索与标签筛选，支持按语言、年份、题材与字幕组多条件组合，搜索结果实时反馈，找不到目标时可切换拼音或外文片名再试。</p>
+      </article>
+    </div>
+    <div class="tags" role="group" aria-label="栏目标签筛选" style="margin-top:1.4rem">
+      <button class="tag active" data-filter="all">全部</button>
+      <button class="tag" data-filter="剧集">剧集</button>
+      <button class="tag" data-filter="电影">电影</button>
+      <button class="tag" data-filter="字幕">字幕</button>
+    </div>
+    <p class="filter-hint" id="filterHint">当前展示全部栏目，点击标签可快速筛选。</p>
+  </div>
+</section>
+
+<section class="alt-bg" id="subteam">
+  <div class="wrap split">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="人人影视字幕译制团队进行时间轴校对与双语字幕制作" loading="lazy" width="900" height="600">
+      <figcaption>字幕译制流程中的翻译、时间轴与校对各环节</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow">字幕译制</span>
+      <h2>人人影视官网首页背后的字幕译制团队</h2>
+      <p>首页上的一行字幕简介，背后往往是翻译、听译、时间轴、校对与压制环节的接力。人人影视官网首页之所以坚持展示译制动态，是希望用户理解每一集内容从片源到成片的完整链路，也便于反馈翻译问题。</p>
+      <ul class="checklist">
+        <li>语种覆盖：英语、日语、韩语、西班牙语与多语种双语对照。</li>
+        <li>分工明确：翻译负责台词准确，时间轴负责节奏，校对负责前后统一。</li>
+        <li>质量控制：重要剧集由两名以上成员交叉校对，减少明显错译。</li>
+        <li>用户反馈：首页提供反馈入口，字幕问题可按集数批量提交。</li>
+        <li>版权声明：所有译制内容仅用于语言学习与交流，请支持正版。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="calendar">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">更新节奏</span>
+      <h2>人人影视官网首页的每周更新节奏与近期资讯</h2>
+      <p>影视资源的更新节奏与海外播出时间紧密相关。以下为首页更新日历中列出的近期动态，包含剧集上新、字幕组开工与片单调整，方便用户按周规划观看安排。</p>
+    </div>
+    <div class="update-list">
+      <div class="update-item">
+        <div class="date">12/03</div>
+        <div>
+          <h4>冬季档新剧首批字幕开工</h4>
+          <p>三部北美冬季档新剧完成片源确认，中英双语字幕进入听译阶段，预计周末前与观众见面。</p>
+        </div>
+        <span class="badge">字幕进行中</span>
+      </div>
+      <div class="update-item">
+        <div class="date">12/02</div>
+        <div>
+          <h4>纪录片专栏片单更新</h4>
+          <p>自然与历史纪录片各新增五部推荐，附编辑短评，帮助用户在长剧集之外找到节奏更舒缓的观看内容。</p>
+        </div>
+        <span class="badge">片单更新</span>
+      </div>
+      <div class="update-item">
+        <div class="date">12/01</div>
+        <div>
+          <h4>周末电影字幕校对完成</h4>
+          <p>本周上映的六部外语电影完成二次校对，时间轴与标点统一，首页电影区卡片同步刷新显示状态。</p>
+        </div>
+        <span class="badge">已上线</span>
+      </div>
+      <div class="update-item">
+        <div class="date">11/29</div>
+        <div>
+          <h4>搜索标签体系调整说明</h4>
+          <p>首页搜索支持按题材与年份组合筛选，新增「迷你剧」与「限定剧」两个标签，便于查找短剧集作品。</p>
+        </div>
+        <span class="badge">功能优化</span>
+      </div>
+      <div class="update-item">
+        <div class="date">11/27</div>
+        <div>
+          <h4>老剧回看专区整理</h4>
+          <p>往年高分剧集按年份重新归档，修复部分失效入口，用户可在口碑推荐榜中更快找到经典内容。</p>
+        </div>
+        <span class="badge">内容整理</span>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:1.8rem">
+      <div class="stat"><strong>6,800+</strong><span>累计译制剧集条目</span></div>
+      <div class="stat"><strong>120+</strong><span>长期合作译制成员</span></div>
+      <div class="stat"><strong>9</strong><span>覆盖语种数量</span></div>
+      <div class="stat"><strong>24h</strong><span>平均字幕上线周期</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">使用指南</span>
+      <h2>新手如何高效使用人人影视官网首页</h2>
+      <p>第一次接触影视资源站的用户，常常会在首页停留较久却不知道从哪点起。下面按「找内容、看更新、反馈问题」三条线索，给出可操作的使用建议，帮助你在几分钟内熟悉人人影视官网首页的主要功能区。</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card">
+        <div class="icon">1</div>
+        <h3>先看更新日历</h3>
+        <p>如果你只想了解最近有什么新内容，直接进入更新日历即可。按日期排列的条目会显示剧集名称与更新集数，无需逐一翻阅。</p>
+      </article>
+      <article class="card">
+        <div class="icon">2</div>
+        <h3>善用搜索与标签</h3>
+        <p>片名不确定时，可输入中文译名、外文原名或拼音首字母；配合标签筛选，能大幅缩小结果范围，减少无效点击。</p>
+      </article>
+      <article class="card">
+        <div class="icon">3</div>
+        <h3>关注字幕动态</h3>
+        <p>若某部剧已经上线但字幕尚未完成，可在字幕动态区查看进度，避免反复刷新首页而错过上线时间。</p>
+      </article>
+      <article class="card">
+        <div class="icon">4</div>
+        <h3>及时提交反馈</h3>
+        <p>发现翻译错误、时间轴错位或入口失效时，通过首页反馈入口提交，说明剧集名称与时间点，能更快得到处理。</p>
+      </article>
+    </div>
+    <div class="interact">
+      <button class="act like" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">328</span></button>
+      <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+      <button class="act" id="copyBtn">🔗 复制链接</button>
+      <button class="act" id="shareBtn">📤 分享提示</button>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于人人影视官网首页的常见问题解答</h2>
+      <p>以下问题来自用户反馈中出现频率较高的场景，涵盖首页功能、字幕状态与反馈渠道，阅读后可减少多数使用中的疑问。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>人人影视官网首页主要提供哪些信息？</summary>
+        <p>首页集中展示热播剧集、电影与纪录片入口、字幕译制动态、每周更新日历以及搜索标签体系，帮助用户在第一时间了解近期内容变化与字幕进度。</p>
+      </details>
+      <details>
+        <summary>为什么有的剧集首页已经显示，但字幕还没有完成？</summary>
+        <p>剧集入口与字幕上线是两个环节。片源确认后相关内容会先行出现，字幕则需要翻译、时间轴与校对接力完成，首页字幕动态区会同步显示当前阶段。</p>
+      </details>
+      <details>
+        <summary>首页搜索找不到想要的片名怎么办？</summary>
+        <p>可以尝试改用外文原名、常见别名或拼音首字母再次搜索，也可以结合年份与题材标签逐步缩小范围；若仍无结果，可通过反馈入口提交片名。</p>
+      </details>
+      <details>
+        <summary>更新日历中的时间与海外播出时间不一致吗？</summary>
+        <p>日历标注的是内容与字幕在国内常见的上线时间，与北美、日韩当地播出时间存在时差，通常会有数小时至一天的间隔，属正常情况。</p>
+      </details>
+      <details>
+        <summary>发现字幕翻译问题应当如何反馈？</summary>
+        <p>建议在反馈中写明剧集名称、集数与大致时间点，并附上原文与建议译法。信息越具体，校对成员定位与修正的效率越高。</p>
+      </details>
+      <details>
+        <summary>使用影视资源站内容时需要注意什么？</summary>
+        <p>相关内容仅用于语言学习与交流讨论，请尊重版权方权益，支持正版渠道观看；网站自身不提供任何付费下载服务，也不鼓励传播。</p>
+      </details>
+    </div>
+    <div class="interact">
+      <button class="act" id="reportBtn">🚩 举报反馈</button>
+      <button class="act" id="submitBtn">✉️ 投稿入口</button>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">语言学习</span>
+      <h2>把人人影视官网首页当作语言学习工具</h2>
+      <p>许多用户最初接触影视资源站是为了追剧，久而久之却意外提升了外语听力。人人影视官网首页展示的双语字幕信息，其实非常适合作为语言学习的辅助材料：先看一遍中英对照理解剧情，再关闭中文字幕重听，最后对照时间轴回看关键对话。</p>
+      <p>建议每周固定选择一到两部剧集，配合原文剧本或字幕文本做精听练习。遇到生词时记录上下文，而不是孤立背诵；遇到语速较快的对话，可以反复拖动时间轴。首页的更新日历还能帮你把学习计划与剧集上线节奏对齐，形成稳定的输入习惯。</p>
+      <ul class="checklist">
+        <li>精听与泛听结合：精听练细节，泛听练语感。</li>
+        <li>双语对照看一遍，再单语回看一遍。</li>
+        <li>记录高频口语表达，而非生僻词表。</li>
+        <li>按周末集中复盘本周剧集中的表达。</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="借助人人影视官网首页双语字幕进行外语听力学习" loading="lazy" width="900" height="600">
+      <figcaption>结合双语字幕进行精听与泛听练习</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>人人影视官网首页</h4>
+        <p>聚焦影视资源站的栏目说明、字幕译制流程与剧集更新节奏，为观众提供清晰的使用指引与内容解析。本页内容仅用于语言学习与交流讨论，请支持正版。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">首页概览</a></li>
+          <li><a href="#columns">栏目结构</a></li>
+          <li><a href="#subteam">字幕译制</a></li>
+          <li><a href="#calendar">更新节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">新手使用指南</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#calendar">更新日历说明</a></li>
+          <li><a href="#columns">搜索与标签</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于与声明</h4>
+        <ul>
+          <li>版权声明与免责说明</li>
+          <li>字幕反馈渠道</li>
+          <li>内容整理小组</li>
+          <li>站点更新日志</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 人人影视官网首页 · 内容仅用于学习与交流</span>
+      <span>本页为影视资源站首页使用说明与资讯整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* tag filter */
+  var tags=document.querySelectorAll('.tag');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var hint=document.getElementById('filterHint');
+  var tagNames={all:'全部', '剧集':'剧集', '电影':'电影', '字幕':'字幕'};
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      var f=t.getAttribute('data-filter'),n=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-tag')===f);
+        c.style.display=show?'':'none';
+        if(show)n++;
+      });
+      hint.textContent='当前筛选：'+(tagNames[f]||f)+'，共显示 '+n+' 个栏目。';
+    });
+  });
+
+  /* search */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(!q){showToast('请输入要搜索的栏目关键词');return;}
+    var hit=0;
+    cards.forEach(function(c){
+      var txt=c.textContent.toLowerCase();
+      var show=txt.indexOf(q.toLowerCase())>-1;
+      c.style.display=show?'':'none';
+      if(show)hit++;
+    });
+    if(hit>0){showToast('找到 '+hit+' 个与「'+q+'」相关的栏目');}
+    else{showToast('未找到相关栏目，试试「字幕」「剧集」等词');}
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch();});
+
+  /* like / fav / copy / share */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=on?n+1:n-1;
+    showToast(on?'感谢认可，已记下你的评价':'已取消点赞');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏':'☆ 收藏本页';
+    showToast(on?'已收藏本页':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);
+      ta.select();document.execCommand('copy');document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+
+  var reportBtn=document.getElementById('reportBtn');
+  reportBtn.addEventListener('click',function(){
+    showToast('已记录反馈，感谢提醒我们核对内容');
+  });
+  var submitBtn=document.getElementById('submitBtn');
+  submitBtn.addEventListener('click',function(){
+    showToast('投稿入口已开放，请附上片名与说明');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"人人影视官网首页",
+      "url":"https://www.rrys-homepage.example/",
+      "description":"人人影视官网首页提供影视资源站使用说明、字幕译制团队介绍、剧集更新日历与常见问题，帮助用户快速了解首页功能与内容。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"人人影视官网首页",
+      "url":"https://www.rrys-homepage.example/",
+      "description":"聚焦影视资源站的栏目说明与字幕译制信息整理，内容仅用于语言学习与交流讨论。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
